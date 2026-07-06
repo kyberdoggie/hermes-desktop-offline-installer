@@ -1,0 +1,51 @@
+# ============================================
+# Hermes Desktop 离线安装包 · 仓库说明
+# ============================================
+#
+# 此仓库仅包含脚本和文档。
+# 二进制文件和缓存不直接入 repo，通过 GitHub Release 分发完整包。
+#
+# 完整离线包 (~4.5 GB) 包含：
+#   - Hermes-Setup.exe
+#   - Python/Node.js/Git/uv/rg/ffmpeg 安装包
+#   - wheels/uv-cache/ (Python 依赖缓存)
+#   - npm-cache/ (npm 包缓存)
+#   - electron-cache/ (Electron 二进制)
+#   - hermes-agent-main/ (源码 + node_modules)
+#
+# 构建完整包：在联网机器上运行 download-*.cmd 生成
+
+# === 二进制安装包 ===
+Hermes-Setup.exe
+PortableGit-*.7z.exe
+python-*.exe
+node-*.zip
+uv-*.zip
+ripgrep-*.zip
+ffmpeg-*.7z
+vs_BuildTools.exe
+
+# === 源码压缩包 ===
+hermes-agent*.zip
+
+# === 生成的缓存目录 ===
+wheels/uv-cache/
+npm-cache/
+electron-cache/
+hermes-agent-main/node_modules/
+hermes-agent-main/venv/
+hermes-agent-main/.venv/
+
+# === 调试临时文件 ===
+check-*.ps1
+clean-*.ps1
+cleanup-*.ps1
+run-uv-sync*.ps1
+verify-*.ps1
+readme.txt
+hermes-desktop-cleanup.cmd
+
+# === 系统/IDE ===
+*.log
+.DS_Store
+Thumbs.db
